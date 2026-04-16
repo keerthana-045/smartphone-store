@@ -34,7 +34,7 @@ function Cart() {
           {/* ITEMS */}
           {cart.map((item) => (
             <div style={styles.row} key={item.id}>
-              <img src={item.image} style={styles.image} />
+              <img src={item.image} alt={item.title} style={styles.image} />
 
               <p>{item.title}</p>
 
